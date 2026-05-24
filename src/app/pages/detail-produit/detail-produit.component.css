@@ -1,0 +1,14 @@
+.detail-container { max-width: 600px; margin: 0 auto; }
+.btn-retour { display: inline-block; color: #1A1A2E; text-decoration: none; font-weight: bold; margin-bottom: 24px; padding: 8px 16px; border: 2px solid #1A1A2E; border-radius: 6px; transition: all 0.2s; }
+.btn-retour:hover { background: #1A1A2E; color: white; }
+.fiche-produit { background: white; border-radius: 16px; padding: 40px; box-shadow: 0 8px 32px rgba(0,0,0,0.1); }
+.fiche-header { display: flex; justify-content: space-between; margin-bottom: 16px; }
+.categorie { font-size: 0.8rem; color: #888; text-transform: uppercase; letter-spacing: 1px; }
+.badge-stock { background: #e8f5e9; color: #2e7d32; padding: 4px 12px; border-radius: 12px; font-size: 0.85rem; }
+.badge-rupture { background: #fce4ec; color: #c62828; padding: 4px 12px; border-radius: 12px; font-size: 0.85rem; }
+h1 { font-size: 2rem; color: #1A1A2E; margin: 0 0 16px; }
+.description { color: #666; font-size: 1rem; line-height: 1.6; margin-bottom: 24px; }
+.prix { font-size: 2rem; font-weight: bold; color: #DD0031; margin-bottom: 8px; }
+.id-info { color: #aaa; font-size: 0.85rem; }
+.not-found { background: #fff3f3; border: 2px solid #DD0031; border-radius: 12px; padding: 40px; text-align: center; }
+.not-found h2 { color: #DD0031; }

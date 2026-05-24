@@ -1,0 +1,19 @@
+<div>
+  <h1>📦 Catalogue — {{ produits.length }} produit(s)</h1>
+  <div class="grille-produits">
+    @for (p of produits; track p.id) {
+      <div class="carte-produit">
+        <div class="carte-header">
+          <span class="categorie">{{ p.categorie }}</span>
+          <span [class]="p.enStock ? 'badge-stock' : 'badge-rupture'">
+            {{ p.enStock ? '✅ En stock' : '❌ Rupture' }}
+          </span>
+        </div>
+        <h3>{{ p.nom }}</h3>
+        <p class="description">{{ p.description }}</p>
+        <p class="prix">{{ p.prix | currency:'MAD':'code':'1.0-0' }}</p>
+        <a [routerLink]="['/produits', p.id]" class="btn-detail">Voir le détail →</a>
+      </div>
+    }
+  </div>
+</div>

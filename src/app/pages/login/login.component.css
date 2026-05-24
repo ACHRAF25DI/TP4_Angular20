@@ -1,0 +1,16 @@
+.login-container { display: flex; justify-content: center; align-items: center; min-height: 60vh; }
+.login-card { background: white; border-radius: 16px; padding: 48px 40px; box-shadow: 0 8px 40px rgba(0,0,0,0.12); width: 100%; max-width: 420px; }
+h1 { color: #1A1A2E; margin-bottom: 4px; text-align: center; }
+.subtitle { color: #888; text-align: center; margin-bottom: 32px; }
+.erreur { background: #fce4ec; color: #c62828; padding: 12px 16px; border-radius: 8px; margin-bottom: 16px; font-size: 0.9rem; }
+.form-login { display: flex; flex-direction: column; gap: 20px; }
+.form-group { display: flex; flex-direction: column; gap: 6px; }
+label { font-weight: 600; color: #1A1A2E; font-size: 0.9rem; }
+input { border: 2px solid #e0e0e0; border-radius: 8px; padding: 12px 16px; font-size: 1rem; transition: border-color 0.2s; }
+input:focus { outline: none; border-color: #DD0031; }
+.form-actions { display: flex; gap: 12px; }
+.btn-connecter { flex: 1; background: #DD0031; color: white; border: none; padding: 14px; border-radius: 8px; font-size: 1rem; font-weight: bold; cursor: pointer; transition: opacity 0.2s; }
+.btn-connecter:hover { opacity: 0.85; }
+.btn-annuler { flex: 1; background: transparent; color: #666; border: 2px solid #e0e0e0; padding: 14px; border-radius: 8px; font-size: 1rem; cursor: pointer; transition: all 0.2s; }
+.btn-annuler:hover { border-color: #1A1A2E; color: #1A1A2E; }
+.hint { color: #aaa; font-size: 0.8rem; text-align: center; margin-top: 16px; }
